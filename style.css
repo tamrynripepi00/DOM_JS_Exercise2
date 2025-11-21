@@ -1,0 +1,43 @@
+body {
+    background-color: lightblue;
+}
+
+/* Card styling */
+#profileCard {
+    width: 260px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f0f0f0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: 0.3s ease;
+    margin: 30px auto;
+}
+
+#profileCard img {
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+button {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #357acb;
+}
+
+/* Active status effect */
+.active-status {
+    background: #d2ffd2;
+    box-shadow: 0 0 15px #4caf50;
+}
